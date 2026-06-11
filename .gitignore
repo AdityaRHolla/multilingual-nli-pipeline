@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS elements
+.DS_Store
+Thumbs.db
+
+# Data and Model storage (Never push these to Git)
+data/
+outputs/
+artifacts/
+*.pt
+*.pth
+*.bin
+*.csv
+
+# Logs and tracking
+*.log
+mlruns/
+wandb/
